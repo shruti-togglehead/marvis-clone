@@ -1,0 +1,7 @@
+export {default as jaw} from './images/home/jaw.png'
+export {default as tp1} from './images/home/tp1.webp'
+export {default as tp2} from './images/home/tp2.webp'
+export {default as tpTop3} from './images/home/tpTop3.png'
+export {default as tpBottom3} from './images/home/tpBottom3.webp'
+export {default as tp4} from './images/home/tp4.webp'
+export {default as tp5} from './images/home/tp5.webp'
